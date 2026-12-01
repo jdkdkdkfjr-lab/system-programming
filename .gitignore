@@ -1,0 +1,11 @@
+# This repo lives in $HOME: ignore everything by default, then allow only source.
+*
+!*/
+!*.c
+!*.h
+!Makefile
+!README.md
+!.gitignore
+# Never track dotfiles/dot-directories (.ssh, .config, .claude, .local, ...)
+.*
+!.gitignore
